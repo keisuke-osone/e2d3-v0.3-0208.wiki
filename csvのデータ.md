@@ -1,0 +1,15 @@
+Year: 年数
+households: 世帯数
+Cereals: 穀物
+Fish&shellfish: 魚介類
+Meat: 肉類
+Vegetables&seaweeds: 野菜海藻
+Meals_outside: 外食
+Electricity: 電気代
+Gas: ガス代
+Water: 水道代
+Clothing: 被服費
+Footwear: 靴代
+Medicines: 薬代
+School: 教育費
+Tobacco: タバコ 
